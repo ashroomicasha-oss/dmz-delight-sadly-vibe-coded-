@@ -1,0 +1,12 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    { "item": "farmersdelight:raw_pasta" }, { "item": "minecraft:egg" },
+    { "item": "farmersdelight:cabbage_leaf" }, { "item": "minecraft:porkchop" }
+  ],
+  "result": { "item": "dmzdelight:capsule_ramen" },
+  "container": { "item": "minecraft:bowl" },
+  "experience": 1.0,
+  "cookingtime": 200
+}

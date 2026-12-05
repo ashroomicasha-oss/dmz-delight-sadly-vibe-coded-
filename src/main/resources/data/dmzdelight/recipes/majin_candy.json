@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:sugar" }, { "item": "minecraft:sugar" },
+    { "item": "minecraft:sweet_berries" }, { "item": "minecraft:sweet_berries" }
+  ],
+  "result": { "item": "dmzdelight:majin_candy", "count": 4 }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    { "item": "farmersdelight:wheat_dough" }, { "item": "minecraft:porkchop" },
+    { "item": "farmersdelight:cabbage_leaf" }
+  ],
+  "result": { "item": "dmzdelight:chichi_dumplings", "count": 2 },
+  "experience": 0.5,
+  "cookingtime": 200
+}

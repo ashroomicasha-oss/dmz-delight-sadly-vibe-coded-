@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "recipe_book_tab": "meals",
+  "ingredients": [
+    { "tag": "dmzdelight:raw_dinosaur_meat" }, { "tag": "dmzdelight:raw_dinosaur_meat" },
+    { "item": "farmersdelight:rice" }, { "item": "farmersdelight:onion" },
+    { "item": "farmersdelight:tomato" }, { "item": "minecraft:carrot" }
+  ],
+  "result": { "item": "dmzdelight:dinosaur_meat_stew" },
+  "container": { "item": "minecraft:bowl" },
+  "experience": 1.0,
+  "cookingtime": 200
+}

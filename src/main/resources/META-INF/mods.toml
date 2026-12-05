@@ -1,0 +1,41 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="dmzdelight"
+version="1.0.0"
+displayName="DMZ Delight"
+description='''
+A Farmer's Delight addon for DragonMine Z: Saiyan-sized meals,
+cooked in the Cooking Pot.
+'''
+
+[[dependencies.dmzdelight]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.dmzdelight]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.dmzdelight]]
+modId="farmersdelight"
+mandatory=true
+versionRange="[1.2,)"
+ordering="AFTER"
+side="BOTH"
+
+# Verify DragonMine Z's mod id in its mods.toml before flipping this to true.
+[[dependencies.dmzdelight]]
+modId="dragonminez"
+mandatory=false
+versionRange="[2.0,)"
+ordering="AFTER"
+side="BOTH"
